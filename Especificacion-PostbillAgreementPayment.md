@@ -43,109 +43,13 @@ Servicio diseñado para notificar el pago de conceptos asociados a un convenio. 
 
 ### Diagrama de Arquitectura
 
-```mermaid
-architecture-beta
-    group canal(cloud)[Canal]
-    group banco_popular(cloud)[BANCO POPULAR]
-    group backends(cloud)[Backends]
-    group seguridad_front(internet)[Seguridad Front] in banco_popular
-    group seguridad_back(internet)[Seguridad Backend] in banco_popular
-    group integracion(server)[Integracion y Auditoria] in banco_popular
-    
-    service canal1(server)[SOFIA] in canal
-    service dp_front(internet)[Datapower Front] in seguridad_front
-    service dp_back(internet)[Datapower Legacy] in seguridad_back
-    service bus(server)[ESB] in integracion
-    service auditoria(database)[DB Auditoria] in integracion
-    service wsrr(disk)[WSRR] in integracion
-    service backend1(cloud)[Flexcube] in backends
-    service backend2(cloud)[Convenio] in backends
+![diagrama](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcreately.com%2Fdiagram%2Fexample%2FWCnOrjKrYJM%2Fdiagrama-de-arquitectura&psig=AOvVaw0WMgDBsIETmhm703Jku809&ust=1761766805953000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKjv9PfSx5ADFQAAAAAdAAAAABAL)
 
-    canal1:R --> L:dp_front
-    dp_front:R --> T:bus
-    bus:L --> T:auditoria
-    bus:B --> T:wsrr
-    bus:R --> L:backend1
-    bus:R --> L:dp_back
-    dp_back:R --> L:backend2
-```
 
-### Diagrama de Secuencia
-
-```mermaid
----
-config:
-  theme: redux
-  look: neo
----
-sequenceDiagram
-title Secuencia de integración Ws - Propio método POST /Notify
-
-  actor Sofia as Sofia
-  participant DP1 as Datapower Int
-  participant Bus as ESB
-  participant DP2 as Datapower Ext
-  participant B1 as Flexcube
-  participant B2 as Convenio
-
-  Sofia ->> DP1: Request
-  DP1 ->> Bus: PostbillAgreementPayment
-  Bus ->> B1: CreateMMCollection
-  B1 -->> Bus: Response
-
-  alt
-    Bus ->> DP2: Notificar al convenio
-    DP2 ->> B2:  Request Metodo POST /Notify
-    B2 -->> DP2: Response convenio
-    DP2 -->> Bus: Response
-   Note over Bus,B2: Abono exitoso en Flexcube
- else 
-    Bus ->> B1: ReverseUPTransaction
-    B1 -->> Bus: Response
-        Note over Bus,B2: Error Abono no exitoso en Flexcube o convenio
- end
-  
-  Bus -->> DP1: Response
-  DP1 -->> Sofia: Respons
-```
 
 ### Diagrama de Componentes
 
-```mermaid
----
-config:
-  theme: redux
-  look: neo
----
-graph LR
-    FC[FlexCube]
-    Client[Sofia]
-    Server[Datapower]
-    App_1[SrvCreateMMCollectionStandard]
-    App_2[SrvReverseUPTransactionStandard]
-    App_3[SrvBillAgreementStandardPaymentREST] 
-    orch[SrvBillAgreementStandardPaymentOrqREST]
-    App_Fc[SrvBillAgreementStandardPaymentFcdREST]
 
-    Client -->|HTTPS/REST| Server
-    Server -->|Request| App_Fc
-    App_Fc -->|MQ| orch
-    orch -->|MQ| App_1
-    orch -->|MQ| App_2
-    orch -->|MQ| App_3
-    App_1 -->|Request/response|FC
-    App_2 -->|Request/response|FC
-    App_3 -->|Request/response|Datapower
-    Datapower -->|Request/response|Convenio
-    
-    subgraph ESB
-       orch
-       App_1
-       App_2
-       App_3
-       App_Fc
-    end
-```
 
 ### Descripcion del Diagrama de interaccion de Componentes
 
