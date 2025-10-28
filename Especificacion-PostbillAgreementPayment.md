@@ -70,6 +70,45 @@ architecture-beta
     dp_back:R --> L:backend2
 ```
 
+### Diagrama de Secuencia
+
+```mermaid
+---
+config:
+  theme: redux
+  look: neo
+---
+sequenceDiagram
+title Secuencia de integración Ws - Propio método POST /Notify
+
+  actor Sofia as Sofia
+  participant DP1 as Datapower Int
+  participant Bus as ESB
+  participant DP2 as Datapower Ext
+  participant B1 as Flexcube
+  participant B2 as Convenio
+
+  Sofia ->> DP1: Request
+  DP1 ->> Bus: PostbillAgreementPayment
+  Bus ->> B1: CreateMMCollection
+  B1 -->> Bus: Response
+
+  alt
+    Bus ->> DP2: Notificar al convenio
+    DP2 ->> B2:  Request Metodo POST /Notify
+    B2 -->> DP2: Response convenio
+    DP2 -->> Bus: Response
+   Note over Bus,B2: Abono exitoso en Flexcube
+ else 
+    Bus ->> B1: ReverseUPTransaction
+    B1 -->> Bus: Response
+        Note over Bus,B2: Error Abono no exitoso en Flexcube o convenio
+ end
+  
+  Bus -->> DP1: Response
+  DP1 -->> Sofia: Respons
+```
+
 ### Diagrama de Componentes
 
 ```mermaid
