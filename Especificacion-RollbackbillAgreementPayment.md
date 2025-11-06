@@ -39,7 +39,7 @@
 
 ## Descripción del Servicio
 
-
+Servicio diseñado para reversar el pago o notificación de conceptos asociados a un convenio. El método ``POST /Rollback`` debita la notificación de un recaudo desde el canal de oficinas (Sofia).
 
 ### Diagrama de Arquitectura
 
