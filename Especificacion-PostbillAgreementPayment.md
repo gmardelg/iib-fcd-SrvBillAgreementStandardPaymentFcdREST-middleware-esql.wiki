@@ -28,7 +28,7 @@
 | :-------------------------------- | :----------------------------------------------------------------------------------------- |
 | Nombre Técnico                    | SrvBillAgreementStandardPaymentFcdREST <br> SrvCreateMMCollectionStandard <br> SrvReverseUPTransactionStandard <br> SrvBillAgreementStandardPaymentREST <br>  SrvBillAgreementStandardPaymentOrqREST |
 | Operaciones del Servicio          | PostbillAgreementPayment |
-| Contexto del Servicio             | /agreementsManagement/v1/Payments/Agreement/Notify |
+| Contexto del Servicio             |  |
 | Proyecto                          | WS propio Tipo Rest |
 | Consumidor (Frontend)             | Sofia |
 | Proveedor (Backend)               | Convenio - Flexcube |
