@@ -296,6 +296,6 @@ Content-Type: application/json; charset=utf-8
 |  400   | Petición incorrecta                    |
 |  408   | Timeout del backend                    |
 |  412   | RqUID requerido                        |
-|  420   | Error en el backend                    |
+|  418   | Soy una tetera                    |
 |  500   | Error interno en el servidor           |
 |  508   | Timeout                                |
