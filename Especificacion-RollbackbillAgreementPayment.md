@@ -148,8 +148,8 @@ graph LR
 | ---- | ----- | ---------- |
 | Fachada | SrvBillAgreementStandardPaymentFcdREST |Aplicación para exponer la funcionalidad.|
 | Atómico | SrvBillAgreementStandardPaymentOrqREST | Servicio responsable de la lógica de orquestación. |
-| Atómico | | Aplicación específica para reversar la notificación a FlexCube. |
-| Atómico | SrvBillAgreementStandardRollbackREST |  |
+| Atómico | SrvReverseUPTransactionStandard | Aplicación específica para reversar la notificación a FlexCube. |
+| Atómico | SrvBillAgreementStandardRollbackREST | Aplicación específica para reversar la notificación al convenio. |
 
 ## Especificación Detallada del Servicio
 
