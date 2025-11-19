@@ -102,7 +102,25 @@
       <details>
         <summary>Mensaje de Respuesta:</summary>
         <b>Headers:</b><br/>
-        
+        <pre><b>X-Original-HTTP-Status-Code:</b> 201<br/><b>Server:</b> Apache-Coyote/1.1<br/><b>X-ApprovalId:</b> 2025-690936<br/><b>X-RqUID:</b> 1760032602754<br/><b>#status#:</b> HTTP/1.1 201 Created<br/><b>Content-Length:</b> 227<br/><b>Date:</b> Thu, 09 Oct 2025 17:56:49 GMT<br/><b>Content-Type:</b> application/json; charset=utf-8</pre>
+        <b>Body:</b>
+        <pre>
+{
+    "MsgRsHdr": {
+        "Status": {
+            "StatusCode": "0",
+            "Severity": "Info",
+            "StatusDesc": "Transacción Exitosa",
+            "AdditionalStatus": {
+                "ServerStatusCode": "0",
+                "Severity": "Info",
+                "StatusDesc": "Transacción Exitosa"
+            },
+            "EndDt": "2025-10-09T12:56:49:14"
+        }
+    }
+}
+        </pre>
       </details>
       </td>
       <td rowspan="1">Funciona</td>
