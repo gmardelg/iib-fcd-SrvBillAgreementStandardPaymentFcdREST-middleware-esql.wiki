@@ -1010,7 +1010,97 @@
 
 ## CP06 - ERROR APLICACION
 
-
+<div class="table-responsive">
+<table class="pruebas">
+  <thead>
+    <tr>
+      <th colspan="2">CP06 - ERROR APLICACION</th>
+      <th colspan="2">Fecha de Ejecución : 09/10/2025</th>
+    </tr>
+    <tr>
+      <th colspan="2">
+        URL de prueba: <b>POST https://10.200.157.5:7859/agreementsManagement/v1/Payments/Bill/Rollback</b>
+      </th>
+      <th>ESTADO PRUEBA</th>
+      <th>OBSERVACIONES</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="1">
+      <details>
+        <summary>Mensaje inyectado por SoapUI:</summary>
+        <b>Headers:</b><br/>
+        <pre>Sin headers</pre>
+        <b>Body:</b>
+        <pre>
+{
+    "trace": {
+        "X-RqUID": "1760042685482",
+        "X-Channel": "CANALES",
+        "X-CompanyId": "0002",
+        "X-GovIssueIdentType": "CC",
+        "X-IdentSerialNum": "79845117",
+        "X-Version": "1.0",
+        "X-BankIdType": "002",
+        "X-BankId": "002",
+        "X-BranchId": "040",
+        "X-BranchName": "W010956GZQ27",
+        "X-IPAddr": "192.10.20.123",
+        "X-KeyAcctId": "2",
+        "X-NextDay": "2025-10-10T15:44:45",
+        "X-Reverse": true
+    },
+    "Period": "2025-10-10T15:44:45",
+    "InvoiceInfo": {
+        "CodeIAC": "7709998086715",
+        "InvoiceNum": "202500105",
+        "Amt": 264500,
+        "RqUID": "5454"
+    }
+}
+        </pre>
+      </details>
+      </td>
+      <td>
+      <details>
+        <summary>Mensaje de Respuesta:</summary>
+        <b>Headers:</b><br/>
+        <pre><b>X-Original-HTTP-Status-Code:</b> 501<br/><b>Server:</b> Apache-Coyote/1.1<br/><b>X-ApprovalId:</b> 0<br/><b>Connection:</b> close<br/><b>X-RqUID:</b> 1760042685482<br/><b>#status#:</b> HTTP/1.1 501 Not Implemented<br/><b>Content-Length:</b> 520<br/><b>Date:</b> Thu, 09 Oct 2025 20:44:53 GMT<br/><b>Content-Type:</b> application/json; charset=utf-8</pre>
+        <b>Body:</b>
+        <pre>
+{
+    "MsgRsHdr": {
+        "Status": {
+            "StatusCode": "300",
+            "Severity": "Error",
+            "StatusDesc": "No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.",
+            "AdditionalStatus": {
+                "ServerStatusCode": "3",
+                "Severity": "Error",
+                "StatusDesc": "User exception thrown by throw node :  - co.com.bancopopular.payments.fcd.rest.SrvBillAgreementPaymentFcdREST_REQ.RLGetConfigParams -  - User exception thrown by throw node -  - No hay archivo de configuración en WSRR para aplicación. - "
+            },
+            "EndDt": "2025-10-09T15:44:53.0240"
+        }
+    }
+}
+        </pre>
+      </details>
+      </td>
+      <td rowspan="1">Funciona</td>
+      <td rowspan="1">Ejecutar el escenario exitoso o de error del proyecto SoapUi, sin archivo de configuración en WSRR.</td>
+    </tr>
+    <tr>
+      <td colspan="7">
+      <details>
+        <summary>Traza del Servicio:</summary>
+        <table border="1" style="width:100%;"><tr><th>Log</th><th>DATE_EVT_TX</th><th>MSG_EVT_TX</th><th>IDE_EMS</th><th>IDE_PROVIDER</th><th>IDE_SERVICE</th><th>OPERATION_NAME</th><th>TYPE_INVOCATION</th><th>DESC_EVT_TX</th></tr><tr><td colspan="9"><b>Excepción:</b> 3: User exception thrown by throw node :  - co.com.bancopopular.payments.fcd.rest.SrvBillAgreementPaymentFcdREST_REQ.RLGetConfigParams -  - User exception thrown by throw node -  - No hay archivo de configuración en WSRR para aplicación. -</td></tr></table>
+      </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 </body>
 </html>
