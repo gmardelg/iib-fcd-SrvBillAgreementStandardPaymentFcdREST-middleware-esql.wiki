@@ -1536,7 +1536,7 @@
 </div>
 
 
-## CP03 - ERROR VALIDACION ESTRUCT
+## CP03 - ERROR VALIDACION ESTRUCTURA
 
 <div class="table-responsive">
 <table class="pruebas">
