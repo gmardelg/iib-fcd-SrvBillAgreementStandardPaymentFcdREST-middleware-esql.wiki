@@ -479,7 +479,7 @@
       </details>
       </td>
       <td rowspan="1">Funciona</td>
-      <td rowspan="1">?</td>
+      <td rowspan="1">Ejecutar el escenario error de negocio del proyecto SoapUi.</td>
     </tr>
     <tr>
       <td colspan="7">
@@ -633,8 +633,7 @@
       </details>
       </td>
       <td rowspan="1">Funciona</td>
-      <td rowspan="1">Ejecutar el Error Validación De Estructura del proyecto SoapUi. Tener en cuenta que un MPG en datapower que no valida estructura Json, por lo cual, se eliminó el campo obligatorio InvoiceNum del request, generando un error en el Back-End </td>
-    </tr>
+      <td rowspan="1">?</tr>
     <tr>
       <td colspan="7">
       <details>
