@@ -479,7 +479,7 @@
       </details>
       </td>
       <td rowspan="1">Funciona</td>
-      <td rowspan="1">Ejecutar el escenario error de negocio del proyecto SoapUi.</td>
+      <td rowspan="1">?</td>
     </tr>
     <tr>
       <td colspan="7">
