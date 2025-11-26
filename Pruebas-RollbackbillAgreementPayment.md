@@ -83,7 +83,7 @@
       </details>
       </td>
       <td rowspan="1">Funciona</td>
-      <td rowspan="1">?</td>
+      <td rowspan="1">Ejecutar el escenario exitoso del proyecto SoapUi.</td>
     </tr>
     <tr>
       <td colspan="7">
