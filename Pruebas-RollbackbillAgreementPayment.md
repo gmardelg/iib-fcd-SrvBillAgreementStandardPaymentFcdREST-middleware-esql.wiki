@@ -736,7 +736,143 @@
 
 ## CP04 - ERROR TIMEOUT BACKEND
 
-
+<div class="table-responsive">
+<table class="pruebas">
+  <thead>
+    <tr>
+      <th colspan="2">CP04 - ERROR TIMEOUT BACKEND</th>
+      <th colspan="2">Fecha de Ejecución : 09/10/2025</th>
+    </tr>
+    <tr>
+      <th colspan="2">
+        URL de prueba: <b>POST https://10.200.157.5:7859/agreementsManagement/v1/Payments/Bill/Rollback</b>
+      </th>
+      <th>ESTADO PRUEBA</th>
+      <th>OBSERVACIONES</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="1">
+      <details>
+        <summary>Mensaje inyectado por SoapUI:</summary>
+        <b>Headers:</b><br/>
+        <pre>Sin headers</pre>
+        <b>Body:</b>
+        <pre>
+{
+    "trace": {
+        "X-RqUID": "1760042019045",
+        "X-Channel": "CANALES",
+        "X-CompanyId": "0002",
+        "X-GovIssueIdentType": "CC",
+        "X-IdentSerialNum": "79845117",
+        "X-Version": "1.0",
+        "X-BankIdType": "002",
+        "X-BankId": "002",
+        "X-BranchId": "040",
+        "X-BranchName": "W010956GZQ27",
+        "X-IPAddr": "192.10.20.123",
+        "X-KeyAcctId": "2",
+        "X-NextDay": "2025-10-10T15:33:39",
+        "X-Reverse": true
+    },
+    "Period": "2025-10-10T15:33:39",
+    "InvoiceInfo": {
+        "CodeIAC": "7709998086715",
+        "InvoiceNum": "202500105",
+        "Amt": 264500,
+        "RqUID": "5454"
+    }
+}
+        </pre>
+      </details>
+      </td>
+      <td>
+      <details>
+        <summary>Mensaje de Respuesta:</summary>
+        <b>Headers:</b><br/>
+        <pre><b>X-Original-HTTP-Status-Code:</b> 408<br/><b>Server:</b> Apache-Coyote/1.1<br/><b>X-ApprovalId:</b> 0<br/><b>Connection:</b> close<br/><b>X-RqUID:</b> 1760042019045<br/><b>#status#:</b> HTTP/1.1 408 Request Timeout<br/><b>Content-Length:</b> 407<br/><b>Date:</b> Thu, 09 Oct 2025 20:34:12 GMT<br/><b>Content-Type:</b> application/json; charset=utf-8</pre>
+        <b>Body:</b>
+        <pre>
+{
+    "MsgRsHdr": {
+        "Status": {
+            "StatusCode": "300",
+            "Severity": "Error",
+            "StatusDesc": "No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.",
+            "AdditionalStatus": {
+                "ServerStatusCode": "91",
+                "Severity": "Error",
+                "StatusDesc": "User exception thrown by throw node :  - Timeout - Esperando respuesta del convenio - SrvBillAgreementStandardRollbackREST - "
+            },
+            "EndDt": "2025-10-09T15:34:12.7503"
+        }
+    }
+}
+        </pre>
+      </details>
+      </td>
+      <td rowspan="1">Funciona</td>
+      <td rowspan="1">Ejecutar el escenario exitoso del proyecto SoapUi y en tiempo de ejecución ajustar el puerto del backend para causar un Time out.</td>
+    </tr>
+    <tr>
+      <td colspan="7">
+      <details>
+        <summary>Traza del Servicio:</summary>
+        <table border="1" style="width:100%;"><tr><th>Log</th><th>DATE_EVT_TX</th><th>MSG_EVT_TX</th><th>IDE_EMS</th><th>IDE_PROVIDER</th><th>IDE_SERVICE</th><th>OPERATION_NAME</th><th>TYPE_INVOCATION</th><th>DESC_EVT_TX</th></tr><tr><td>1</td><td>20251009153343840</td><td><details><summary>Ver Traza</summary><pre>{
+    &quot;trace&quot;: {
+        &quot;X-RqUID&quot;: &quot;1760042019045&quot;,
+        &quot;X-Channel&quot;: &quot;CANALES&quot;,
+        &quot;X-CompanyId&quot;: &quot;0002&quot;,
+        &quot;X-GovIssueIdentType&quot;: &quot;CC&quot;,
+        &quot;X-IdentSerialNum&quot;: &quot;79845117&quot;,
+        &quot;X-Version&quot;: &quot;1.0&quot;,
+        &quot;X-BankIdType&quot;: &quot;002&quot;,
+        &quot;X-BankId&quot;: &quot;002&quot;,
+        &quot;X-BranchId&quot;: &quot;040&quot;,
+        &quot;X-BranchName&quot;: &quot;W010956GZQ27&quot;,
+        &quot;X-IPAddr&quot;: &quot;192.10.20.123&quot;,
+        &quot;X-KeyAcctId&quot;: &quot;2&quot;,
+        &quot;X-NextDay&quot;: &quot;2025-10-10T15:33:39&quot;,
+        &quot;X-Reverse&quot;: true
+    },
+    &quot;Period&quot;: &quot;2025-10-10T15:33:39&quot;,
+    &quot;InvoiceInfo&quot;: {
+        &quot;CodeIAC&quot;: &quot;7709998086715&quot;,
+        &quot;InvoiceNum&quot;: &quot;202500105&quot;,
+        &quot;Amt&quot;: 264500,
+        &quot;RqUID&quot;: &quot;5454&quot;
+    }
+}</pre></details></td><td>CANALES</td><td>IBUS</td><td>SrvBillAgreementStandardPaymentFcdREST</td><td>RollbackbillAgreementPayment</td><td>WS-REST</td><td>N/A</td></tr><tr><td>2</td><td>20251009153343861</td><td><details><summary>Ver Traza</summary><pre>{
+    &quot;Period&quot;: &quot;2025-10-10T15:33:39&quot;,
+    &quot;InvoiceInfo&quot;: {
+        &quot;CodeIAC&quot;: &quot;7709998086715&quot;,
+        &quot;InvoiceNum&quot;: &quot;202500105&quot;,
+        &quot;Amt&quot;: 264500,
+        &quot;RqUID&quot;: &quot;5454&quot;
+    }
+}</pre></details></td><td>CANALES</td><td>CONVENIO</td><td>SrvBillAgreementStandardRollbackREST</td><td>RollbackbillAgreementPayment</td><td>REST</td><td>N/A</td></tr><tr><td>4</td><td>20251009153412760</td><td><details><summary>Ver Traza</summary><pre>{
+    &quot;MsgRsHdr&quot;: {
+        &quot;Status&quot;: {
+            &quot;StatusCode&quot;: &quot;300&quot;,
+            &quot;Severity&quot;: &quot;Error&quot;,
+            &quot;StatusDesc&quot;: &quot;No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.&quot;,
+            &quot;AdditionalStatus&quot;: {
+                &quot;ServerStatusCode&quot;: &quot;91&quot;,
+                &quot;Severity&quot;: &quot;Error&quot;,
+                &quot;StatusDesc&quot;: &quot;User exception thrown by throw node :  - Timeout - Esperando respuesta del convenio - SrvBillAgreementStandardRollbackREST - &quot;
+            },
+            &quot;EndDt&quot;: &quot;2025-10-09T15:34:12.7503&quot;
+        }
+    }
+}</pre></details></td><td>CANALES</td><td>IBUS</td><td>SrvBillAgreementStandardPaymentFcdREST</td><td>RollbackbillAgreementPayment</td><td>WS-REST</td><td>No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.</td></tr><tr><td colspan="9"><b>Excepción:</b> 91: User exception thrown by throw node :  - Timeout - Esperando respuesta del convenio - SrvBillAgreementStandardRollbackREST -</td></tr></table>
+      </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 
 ## CP05 - ERROR CONEXION
