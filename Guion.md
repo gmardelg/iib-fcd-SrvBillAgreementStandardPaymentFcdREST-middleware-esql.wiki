@@ -105,6 +105,11 @@ Para los archivos de configuración ***PaymentsAgreement.xml*** y **PaymentsBill
 
 *(Aplicar las propiedades del archivo .properties al .bar)*
 
+|***Propiedad en Ambiente DEV***|***Valor***|
+| ---------------------------- | --------- |
+|co.com.bancopopular.payments.fcd.rest.SrvBillAgreementPaymentFcdREST_REQ#additionalInstances|25|
+|co.com.bancopopular.payments.fcd.rest.SrvBillAgreementPaymentFcdREST_RESP#additionalInstances|25|
+
 |***Propiedad en Ambiente QA***|***Valor***|
 | ---------------------------- | --------- |
 |co.com.bancopopular.payments.fcd.rest.SrvBillAgreementPaymentFcdREST_REQ#additionalInstances|25|
