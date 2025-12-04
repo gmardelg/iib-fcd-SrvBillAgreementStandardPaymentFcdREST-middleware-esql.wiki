@@ -94,6 +94,12 @@ Antes de realizar el cargue de **Archivo(s) de Configuración** de cada servicio
 
 Para los archivos de configuración ***PaymentsAgreement.xml*** y **PaymentsBill.xml** habría que ajustar las propiedades.
 
+|**Ambiente**|Propiedad|
+| - | - |
+|**MPG o WSP**|mpg.convenios.inquiries.lgy.ext|
+|**Desarrollo**|  |
+|**QA**| `https://10.213.83.83:55488`|
+|**PD**| `https://Ip:Puerto` |
 
 ## Despliegue de los Componentes de la Solución
 
