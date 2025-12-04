@@ -97,7 +97,7 @@ Para los archivos de configuración ***PaymentsAgreement.xml*** y **PaymentsBill
 |**Ambiente**|Propiedad|
 | - | - |
 |**MPG o WSP**|mpg.convenios.inquiries.lgy.ext|
-|**Desarrollo**|  |
+|**Desarrollo**| `https://10.213.81.69:55488` |
 |**QA**| `https://10.213.83.83:55488`|
 |**PD**| `https://Ip:Puerto` |
 
