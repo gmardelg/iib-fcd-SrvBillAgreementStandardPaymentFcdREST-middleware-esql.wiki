@@ -56,7 +56,7 @@ config:
 sequenceDiagram
 title Secuencia de integración Ws - Propio método POST /Notify
 
-  actor Sofia as Julio
+  actor Sofia as Sofia
   participant DP1 as Datapower Int
   participant Bus as ESB
   participant DP2 as Datapower Ext
