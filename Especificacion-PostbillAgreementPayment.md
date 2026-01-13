@@ -56,12 +56,12 @@ config:
 sequenceDiagram
 title Secuencia de integración Ws - Propio método POST /Notify
 
-  actor Sofia as Sofia
+  actor Sofia as Julio
   participant DP1 as Datapower Int
   participant Bus as ESB
   participant DP2 as Datapower Ext
   participant B1 as Flexcube
-  participant B2 as AST
+  participant B2 as Convenio
 
   Sofia ->> DP1: Request
   DP1 ->> Bus: PostbillAgreementPayment
