@@ -61,7 +61,7 @@ title Secuencia de integración Ws - Propio método POST /Notify
   participant Bus as ESB
   participant DP2 as Datapower Ext
   participant B1 as Flexcube
-  participant B2 as Convenio
+  participant B2 as AST
 
   Sofia ->> DP1: Request
   DP1 ->> Bus: PostbillAgreementPayment
