@@ -141,78 +141,39 @@ Para servicios Rest validar el contrato del servicio [PostbillAgreementPayment.y
 ### Ejemplo Mensaje de Entrada
 
 ```
-POST <https://10.200.157.5:7859/agreementsManagement/v1/Payments/Agreement/Notify HTTP/1.1>
-Accept-Encoding: gzip,deflate
-Content-Type: application/json;charset=UTF-8
-Content-Length: 1672
-Host: 10.200.157.5:7859
-Connection: Keep-Alive
-User-Agent: Apache-HttpClient/4.5.5 (Java/15)
-
 {
     "trace": {
         "X-RqUID": "1760032602754",
-        "X-Channel": "CANALES",
-        "X-CompanyId": "0002",
+        "X-ClientDt": "2025-10-10T12:56:42Z",
         "X-GovIssueIdentType": "CC",
-        "X-IdentSerialNum": "79845117",
         "X-Version": "1.0",
-        "X-BankIdType": "002",
-        "X-BankId": "002",
-        "X-BranchId": "040",
         "X-BranchName": "W010956GZQ27",
         "X-IPAddr": "192.10.20.123",
-        "X-KeyAcctId": "2",
-        "X-NextDay": "2025-10-10T12:56:42"
+        "X-KeyAcctId": "2"
     },
-    "Period": "2025-10-10T12:56:42",
     "InvoiceInfo": {
+        "Amt": 264500,
         "AgrmId": "3356",
         "SvcId": "RB00",
-        "InvoiceNum": "202500105",
-        "Amt": 264500,
-        "CodeIAC": "7709998086715",
-        "ExpDt": "2025-01-24",
-        "PmtType": "EF",
-        "ChType": "BPOP"
+        "InvoiceDate": "2025-01-10",
+        "InvoiceNumber": "INV20250110001"
     },
-    "PmtReferences": [
-        {
-            "Reference1": "202500105",
-            "Reference2": "Prueba2",
-            "Reference3": "Prueba3",
-            "Reference4": "Prueba4",
-            "Reference5": "Prueba5"
-        }
-    ],
     "CustId": {
         "CustIdentType": "1",
         "CustIdentNum": "106246212"
     },
     "PersonInfo": {
-        "CustId": {
-            "CustIdentType": "1",
-            "CustIdentNum": "106246212"
-        },
-        "CustName": {
-            "FirstName": "Andres",
-            "MiddleName": "Felipe",
-            "LastName": "Arias",
-            "SecondLastName": "Gonzalez"
-        },
-        "Addr1": "Car. 3#12-28",
-        "Desc": "Cuenta de nomina"
+        "FirstName": "Andres",
+        "LastName": "Arias",
+        "MiddleName": "Felipe",
+        "Email": "andres.arias@example.com"
     },
-    "AdditionalData": {
-        "CustId": {
-            "CustIdentType": "0",
-            "CustIdentNum": "139712658713"
-        },
-        "CustName": {
-            "Names": "Empresa",
-            "Surnames": "Empresa"
-        },
-        "Addr1": "Car. 3A#17-28"
+    "PmtReferences": {
+        "Reference1": "202500105",
+        "Reference2": "Prueba2",
+        "Reference3": "Prueba3",
+        "Reference4": "Prueba4",
+        "Reference5": "Prueba5"
     }
 }
 ```
@@ -224,58 +185,28 @@ Para servicios Rest validar el contrato del servicio [PostbillAgreementPayment.y
 ### Ejemplo Mensaje de Respuesta Exitosa
 
 ```
-X-Original-HTTP-Status-Code: 201
-Server: Apache-Coyote/1.1
-X-ApprovalId: 2025-690936
-X-RqUID: 1760032602754
-#status#: HTTP/1.1 201 Created
-Content-Length: 227
-Date: Thu, 09 Oct 2025 17:56:49 GMT
-Content-Type: application/json; charset=utf-8
-
 {
-    "MsgRsHdr": {
-        "Status": {
-            "StatusCode": "0",
-            "Severity": "Info",
-            "StatusDesc": "Transacción Exitosa",
-            "AdditionalStatus": {
-                "ServerStatusCode": "0",
-                "Severity": "Info",
-                "StatusDesc": "Transacción Exitosa"
-            },
-            "EndDt": "2025-10-09T12:56:49:14"
-        }
-    }
+    "TransactionId": "TXN20250115003",
+    "Status": "SUCCESS",
+    "Message": "Pago procesado exitosamente",
+    "PaymentAmount": 264500.0,
+    "ConfirmationNumber": "CONF20250115001",
+    "ProcessedDateTime": "2025-01-15T10:40:00Z",
+    "BalanceDue": 0.0
 }
 ```
 
 ### Ejemplo Mensaje de Respuesta Error de Negocio
 
 ```
-X-Original-HTTP-Status-Code: 206
-Server: Apache-Coyote/1.1
-X-ApprovalId: 0
-X-RqUID: 1760036361858
-#status#: HTTP/1.1 206 Partial Content
-Content-Length: 277
-Date: Thu, 09 Oct 2025 18:59:29 GMT
-Content-Type: application/json; charset=utf-8
-
 {
-    "MsgRsHdr": {
-        "Status": {
-            "StatusCode": "100",
-            "Severity": "Error",
-            "StatusDesc": "No es posible procesar la transacción Comuníquese con la Entidad.",
-            "AdditionalStatus": {
-                "ServerStatusCode": "100",
-                "Severity": "Error",
-                "StatusDesc": "Factura ya pagada"
-            },
-            "EndDt": "2025-10-09T13:59:28:81"
-        }
-    }
+    "TransactionId": "TXN20250115004",
+    "Status": "ERROR",
+    "Message": "No es posible procesar la transacción",
+    "PaymentAmount": 0.0,
+    "ConfirmationNumber": "",
+    "ProcessedDateTime": "2025-01-15T10:41:00Z",
+    "BalanceDue": 264500.0
 }
 ```
 
