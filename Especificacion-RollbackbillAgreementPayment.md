@@ -160,37 +160,28 @@ Para servicios Rest validar el contrato del servicio [RollbackbillAgreementPayme
 ### Ejemplo Mensaje de Entrada
 
 ```
-POST <https://10.200.157.5:7859/agreementsManagement/v1/Payments/Bill/Rollback HTTP/1.1>
-Accept-Encoding: gzip,deflate
-Content-Type: application/json;charset=UTF-8
-Content-Length: 596
-Host: 10.200.157.5:7859
-Connection: Keep-Alive
-User-Agent: Apache-HttpClient/4.5.5 (Java/15)
-
 {
     "trace": {
         "X-RqUID": "1760041704426",
-        "X-Channel": "CANALES",
-        "X-CompanyId": "0002",
+        "X-ClientDt": "2025-10-10T15:28:24Z",
         "X-GovIssueIdentType": "CC",
-        "X-IdentSerialNum": "79845117",
         "X-Version": "1.0",
-        "X-BankIdType": "002",
-        "X-BankId": "002",
-        "X-BranchId": "040",
         "X-BranchName": "W010956GZQ27",
         "X-IPAddr": "192.10.20.123",
-        "X-KeyAcctId": "2",
-        "X-NextDay": "2025-10-10T15:28:24",
-        "X-Reverse": true
+        "X-KeyAcctId": "2"
     },
-    "Period": "2025-10-10T15:28:24",
     "InvoiceInfo": {
-        "CodeIAC": "7709998086715",
-        "InvoiceNum": "202500105",
         "Amt": 264500,
-        "RqUID": "1760041682459"
+        "AgrmId": "AGRM001",
+        "SvcId": "SVC1"
+    },
+    "CustId": {
+        "CustIdentType": "CC",
+        "CustIdentNum": "79845117"
+    },
+    "PersonInfo": {
+        "FirstName": "Juan",
+        "LastName": "Pérez"
     }
 }
 ```
@@ -202,58 +193,24 @@ Para servicios Rest validar el contrato del servicio [RollbackbillAgreementPayme
 ### Ejemplo Mensaje de Respuesta Exitosa
 
 ```
-X-Original-HTTP-Status-Code: 201
-Server: Apache-Coyote/1.1
-X-ApprovalId: 2025-261125
-X-RqUID: 1760041704426
-#status#: HTTP/1.1 201 Created
-Content-Length: 227
-Date: Thu, 09 Oct 2025 20:28:26 GMT
-Content-Type: application/json; charset=utf-8
-
 {
-    "MsgRsHdr": {
-        "Status": {
-            "StatusCode": "0",
-            "Severity": "Info",
-            "StatusDesc": "Transacción Exitosa",
-            "AdditionalStatus": {
-                "ServerStatusCode": "0",
-                "Severity": "Info",
-                "StatusDesc": "Transacción Exitosa"
-            },
-            "EndDt": "2025-10-09T15:28:25:94"
-        }
-    }
+    "TransactionId": "TXN20250115001",
+    "Status": "SUCCESS",
+    "Message": "Reverso procesado exitosamente",
+    "RollbackAmount": 264500.0,
+    "ProcessedDateTime": "2025-01-15T10:35:00Z"
 }
 ```
 
 ### Ejemplo Mensaje de Respuesta Error de Negocio
 
 ```
-X-Original-HTTP-Status-Code: 206
-Server: Apache-Coyote/1.1
-X-ApprovalId: 0
-X-RqUID: 1760041752858
-#status#: HTTP/1.1 206 Partial Content
-Content-Length: 277
-Date: Thu, 09 Oct 2025 20:29:18 GMT
-Content-Type: application/json; charset=utf-8
-Body:
 {
-    "MsgRsHdr": {
-        "Status": {
-            "StatusCode": "100",
-            "Severity": "Error",
-            "StatusDesc": "No es posible procesar la transacción Comuníquese con la Entidad.",
-            "AdditionalStatus": {
-                "ServerStatusCode": "100",
-                "Severity": "Error",
-                "StatusDesc": "Factura no existe"
-            },
-            "EndDt": "2025-10-09T15:29:18:65"
-        }
-    }
+    "TransactionId": "TXN20250115002",
+    "Status": "ERROR",
+    "Message": "No es posible procesar la transacción",
+    "RollbackAmount": 0.0,
+    "ProcessedDateTime": "2025-01-15T10:36:00Z"
 }
 ```
 
