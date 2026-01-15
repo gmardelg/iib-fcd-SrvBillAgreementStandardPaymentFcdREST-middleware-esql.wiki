@@ -44,7 +44,6 @@ Para el montaje del servicio SrvBillAgreementStandardPaymentFcdREST que cubren l
 
 |**Componente**|**Descripción**|**Ruta del Guion de instalación**|**Servidor de Integración en el cual desplegar**|
 | :---------- | :----------- | :----------------------------- | :-------------------------------------------- |
-| GlobalCache | Librerías comunes de la nueva arquitectura | svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTOS/Proyectos/Z_Canales/Recibido de Integración/GlobalCache | CANALES |
 | GlobalCacheJava | Librerías comunes de la nueva arquitectura |svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTOS/Proyectos/Z_Canales/Recibido de Integración/GlobalCacheJava | CANALES |
 | CommonRestLib | Librerías comunes de la nueva arquitectura | svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTOS/Proyectos/Z_Canales/Lineamientos/Commons_REST | CANALES |
 
