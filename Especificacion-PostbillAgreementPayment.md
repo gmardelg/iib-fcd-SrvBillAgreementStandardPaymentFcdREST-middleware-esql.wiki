@@ -42,7 +42,32 @@
 Servicio diseñado para notificar el pago de conceptos asociados a un convenio. El método ``POST /Notify`` habilita el recaudo desde el canal de oficinas a nivel nacional (Sofia), por medio de la lectura del código de barras.
 
 ### Diagrama de Arquitectura
+```mermaid
+architecture-beta
+    group canal(cloud)[Canal]
+    group banco_popular(cloud)[BANCO POPULAR]
+    group backends(cloud)[Backends]
+    group seguridad_front(internet)[Seguridad Front] in banco_popular
+    group seguridad_back(internet)[Seguridad Backend] in banco_popular
+    group integracion(server)[Integracion y Auditoria] in banco_popular
+    
+    service canal1(server)[SOFIA] in canal
+    service dp_front(internet)[Datapower Front] in seguridad_front
+    service dp_back(internet)[Datapower Legacy] in seguridad_back
+    service bus(server)[ESB] in integracion
+    service auditoria(database)[DB Auditoria] in integracion
+    service wsrr(disk)[WSRR] in integracion
+    service backend1(cloud)[Flexcube] in backends
+    service backend2(cloud)[Convenio] in backends
 
+    canal1:R --> L:dp_front
+    dp_front:R --> T:bus
+    bus:L --> T:auditoria
+    bus:B --> T:wsrr
+    bus:R --> L:backend1
+    bus:R --> L:dp_back
+    dp_back:R --> L:backend2
+```
 
 
 ### Diagrama de Secuencia
