@@ -90,6 +90,7 @@ Cargar o realizar upload de los archivos de configuración ubicados en la ruta *
 |**Namespace**|N/A|
 |**Version**|1\.0|
 
+Antes de realizar el cargue de **Archivo(s) de Configuración** de cada servicio/operación, se sugiere validar su contenido y remplazar la ***IP*** y ***Puerto*** del ***mpg.convenios.inquiries.lgy.ext*** de acuerdo con el ambiente (QA y Producción).
 
 Para los archivos de configuración ***PaymentsAgreement.xml*** y **PaymentsBill.xml** habría que ajustar las propiedades.
 
