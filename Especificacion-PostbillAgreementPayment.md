@@ -253,13 +253,13 @@ Content-Length: 387
  
  
 {"MsgRsHdr": {"Status": {
-   "StatusCode": "100",
-   "ServerStatusCode": "409",
+   "StatusCode": 100,
+   "ServerStatusCode": 4,
    "Severity": "Error",
    "StatusDesc": "No es posible procesar la transacción. Comuníquese con la Entidad.",
    "AdditionalStatus":    {
-      "StatusCode": "100",
-      "ServerStatusCode": "409",
+      "StatusCode": 100,
+      "ServerStatusCode": 4,
       "Severity": "Error",
       "StatusDesc": "El contacto con banco: 2, tipo: AHO y numero de cuenta: 500217098554 ya existe"
    },
