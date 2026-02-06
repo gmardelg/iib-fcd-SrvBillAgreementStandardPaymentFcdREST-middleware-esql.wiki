@@ -203,8 +203,8 @@ Content-Length: 555
  
 {
    "MsgRsHdr": {"Status":    {
-      "StatusCode": 0,
-      "ServerStatusCodee": 0,
+      "StatusCodee": 0,
+      "ServerStatusCode": 0,
       "Severity": "Info",
       "StatusDesc": "Transaccion Exitosa",
       "AdditionalStatus":       {
