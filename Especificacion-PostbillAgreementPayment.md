@@ -263,7 +263,7 @@ Content-Length: 387
       "Severity": "Error",
       "StatusDesc": "El contacto con banco: 2, tipo: AHO y numero de cuenta: 500217098554 ya existe"
    },
-   "EndDt": "2026-01-02 16:11:54.863258"
+   "EndDt": 2045
 }}}
 ```
  
