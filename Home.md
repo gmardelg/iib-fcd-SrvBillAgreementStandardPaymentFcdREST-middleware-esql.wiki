@@ -22,7 +22,7 @@ El método ```POST /Rollback``` operación ``RollbackbillAgreementPayment`` debi
 
 HTTPS/REST
 
-## Respositorios servicios atomicos de la funcionalidad
+## Repositorios servicios atomicos de la funcionalidad
 
 - [SrvCreateMMCollectionStandard](https://github.com/BancoPopular/iib-srv-SrvCreateMMCollectionStandard-middleware-esql)
 - [SrvReverseUPTransactionStandard](https://github.com/BancoPopular/iib-srv-SrvReverseUPTransactionStandard-middleware-esql)
