@@ -24,8 +24,8 @@ HTTPS/REST
 
 ## Respositorios servicios atomicos de la funcionalidad
 
-- [SrvCreateMMCollectionStandardFlexcube](https://github.com/BancoPopular/iib-srv-SrvCreateMMCollectionStandardFlexcube-middleware-esql)
-- [SrvReverseUPTransactionStandardConvenio](https://github.com/BancoPopular/iib-srv-SrvReverseUPTransactionStandardConvenio-middleware-esql)
+- [SrvCreateMMCollectionStandard](https://github.com/BancoPopular/iib-srv-SrvCreateMMCollectionStandardFlexcube-middleware-esql)
+- [SrvReverseUPTransactionStandard](https://github.com/BancoPopular/iib-srv-SrvReverseUPTransactionStandardConvenio-middleware-esql)
 - [SrvBillAgreementStandardPaymentREST](https://github.com/BancoPopular/iib-srv-SrvBillAgreementStandardPaymentREST-middleware-esql)
 - [SrvBillAgreementStandardRollbackREST](https://github.com/BancoPopular/iib-srv-SrvBillAgreementStandardRollbackREST-middleware-esql)
 - [SrvBillAgreementStandardPaymentOrqREST](https://github.com/BancoPopular/iib-orch-SrvBillAgreementStandardPaymentOrqREST-middleware-esql)
