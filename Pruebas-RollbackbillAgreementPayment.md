@@ -14,7 +14,7 @@
     </tr>
     <tr>
       <th colspan="2">
-        URL de prueba: <b>POST https://10.200.157.5:7860/agreementsManagement/v1/Payments/Bill/Rollback</b>
+        URL de prueba: <b>POST https://10.200.157.6:7860/agreementsManagement/v1/Payments/Bill/Rollback</b>
       </th>
       <th>ESTADO PRUEBA</th>
       <th>OBSERVACIONES</th>
