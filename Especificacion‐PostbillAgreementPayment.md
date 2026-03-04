@@ -2,7 +2,7 @@
 
 - [Introducción](#introducción)
 
-  - [Información General](#información-general)
+  - [Informacion General](#informacion-general)
 
 - [Descripción del Servicio](#descripción-del-servicio)
 
@@ -22,7 +22,7 @@
 
 ## Introducción
 
-### Información General
+### Informacion General
 
 | Nombre Servicio                   | BillAgreementStandardPayment                                                               |
 | :-------------------------------- | :----------------------------------------------------------------------------------------- |
