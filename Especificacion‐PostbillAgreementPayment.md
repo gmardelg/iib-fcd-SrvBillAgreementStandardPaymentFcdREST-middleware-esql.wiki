@@ -52,7 +52,7 @@ architecture-beta
     group seguridad_back(internet)[Seguridad Backend] in banco_popular
     group integracion(server)[Integracion y Auditoria] in banco_popular
     
-    service canal1(server)[SOFIA] in canal
+    service canal1(server)[MARIA] in canal
     service dp_front(internet)[Datapower Front] in seguridad_front
     service dp_back(internet)[Datapower Legacy] in seguridad_back
     service bus(server)[ESB] in integracion
