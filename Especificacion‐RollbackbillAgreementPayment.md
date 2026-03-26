@@ -26,7 +26,7 @@
 
 | Nombre Servicio                   | BillAgreementStandardPayment                                                               |
 | :-------------------------------- | :----------------------------------------------------------------------------------------- |
-| Nombre Técnico                    | SrvBillAgreementStandardPaymentFcdREST <br>  SrvReverseUPTransactionStandard <br> SrvBillAgreementStandardRollbackREST <br> SrvBillAgreementStandardPaymentOrqREST |
+| Nombre Técnico                    | SrvBillAgreementStandardPaymentFcdREST <br>  SrvReverseUPTransactionStandar <br> SrvBillAgreementStandardRollbackREST <br> SrvBillAgreementStandardPaymentOrqREST |
 | Operaciones del Servicio          | RollbackbillAgreementPayment |
 | Contexto del Servicio             | /agreementsManagement/v1/Payments/Bill/Rollback |
 | Proyecto                          | WS propio Tipo Rest |
