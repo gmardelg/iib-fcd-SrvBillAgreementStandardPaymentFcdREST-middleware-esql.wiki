@@ -29,7 +29,7 @@
 | Campo | Valor |
 |:------|:------|
 | **Nombre Servicio** | SrvFundsTransferSPIOnUs |
-| **Nombre Técnico** | SrvGetContactAccountError<br>SrvGetContactAccountASTFcdRest|
+| **Nombre Técnico** | SrvGetContactAccount<br>SrvGetContactAccountASTFcdRest|
 | **Operaciones del Servicio** | postTransfersSPIOnUs |
 | **Contexto del Servicio** | /transfersManagement/v1/Xfer/TransfersSPIOnUs/AddFundTransfer |
 | **Protocolo** | HTTPS |
