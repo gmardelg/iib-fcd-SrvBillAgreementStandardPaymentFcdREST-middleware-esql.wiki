@@ -25,10 +25,11 @@
 ### Informacion General
 
 
+
 | Campo | Valor |
 |:------|:------|
 | **Nombre Servicio** | SrvFundsTransferSPIOnUs |
-| **Nombre Técnico** | SrvBillAgreementStandardPaymentFcdREST<br>SrvCreateMMCollectionStandard<br>SrvReverseUPTransactionStandard<br>SrvBillAgreementStandardPaymentREST<br>SrvBillAgreementStandardPaymentOrqREST|
+| **Nombre Técnico** | SrvFundsTransferSPIOnUsFlexcube<br>SrvFundsTransferSPIOnUsOrch<br>SrvFundsTransferSPIOnUsMonitor<br>SrvFundsTransferSPIOnUsFlexcubeRev<br>SrvFundsTransferSPIOnUsFcdRest|
 | **Operaciones del Servicio** | postTransfersSPIOnUs |
 | **Contexto del Servicio** | /transfersManagement/v1/Xfer/TransfersSPIOnUs/AddFundTransfer |
 | **Protocolo** | HTTPS |
