@@ -24,18 +24,21 @@
 
 ### Informacion General
 
-| Nombre Servicio                   | BillAgreementStandardPayment                                                               |
-| :-------------------------------- | :----------------------------------------------------------------------------------------- |
-| Nombre Técnico                    | SrvBillAgreementStandardPaymentFcdREST <br> SrvCreateMMCollectionStandard <br> SrvReverseUPTransactionStandard <br> SrvBillAgreementStandardPaymentREST <br> SrvBillAgreementStandardPaymentOrqREST |
-| Operaciones del Servicio          | PostbillAgreementPayment |
-| Contexto del Servicio             | /agreementsManagement/v1/Payments/Agreement/Notify |
-| Proyecto                          | WS propio Tipo Rest |
-| Consumidor (Frontend)             | Sofia |
-| Proveedor (Backend)               | Convenio - Flexcube |
-| Contiene Reverso Manual           | No |
-| Contiene Reverso Automático       | Si |
-| Contiene Orquestaciones           | Si |
-| Tiene más de un componente simple | Si |
+
+| Campo | Valor |
+|:------|:------|
+| **Nombre Servicio** | SrvFundsTransferSPIOnUs |
+| **Nombre Técnico** | SrvFundsTransferSPIOnUsFlexcube<br>SrvFundsTransferSPIOnUsOrch<br>SrvFundsTransferSPIOnUsMonitor<br>SrvFundsTransferSPIOnUsFlexcubeRev<br>SrvFundsTransferSPIOnUsFcdRest|
+| **Operaciones del Servicio** | postTransfersSPIOnUs |
+| **Contexto del Servicio** | /transfersManagement/v1/Xfer/TransfersSPIOnUs/AddFundTransfer |
+| **Protocolo** | HTTPS |
+| **Proyecto** | Sistema de Pagos Inmediatos - SPI|
+| **Consumidor (Frontend)** | ADL (PB y BM) |
+| **Proveedor (Backend)** | Flexcube, Monitor,RDM  |
+| **Contiene Reverso Manual** | No |
+| **Contiene Reverso Automático** | Si |
+| **Contiene Orquestaciones** | Si |
+| **Tiene más de un componente simple** | Si |
 
 ## Descripción del Servicio
 
