@@ -30,7 +30,7 @@
 | **Nombre Servicio** | SrvFundsTransferSPIOnUs |
 | **Nombre Técnico** | SrvGetContactAccountAST<br>SrvGetContactAccountASTFcdRest|
 | **Operaciones del Servicio** | postTransfersSPIOnUs |
-| **Contexto del Servicio** | /transfersManagement/v1/Xfer/TransfersSPIOnUs/AddFundTransfer |
+| **Contexto del Servicio** | /agreementsManagement/v1/Payments/Bill/Rollback |
 | **Protocolo** | HTTPS |
 | **Proyecto** | Sistema de Pagos Inmediatos - SPI|
 | **Consumidor (Frontend)** | ADL (PB y BM) |
