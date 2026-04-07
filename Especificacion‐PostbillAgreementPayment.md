@@ -95,7 +95,7 @@ sequenceDiagram
     actor ADL
     participant Dp as Datapower Externo
     participant Bus as ESB
-    participant B1 as Fiserv
+    participant B1 as Flexcube
 
     ADL->>Dp: Request
     Dp->>Bus: Request
