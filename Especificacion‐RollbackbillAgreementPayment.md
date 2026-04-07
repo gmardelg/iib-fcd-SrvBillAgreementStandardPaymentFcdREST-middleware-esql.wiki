@@ -89,7 +89,7 @@ title Secuencia de integración Ws - Propio método POST /Rollback
   participant Bus as ESB
   participant DP2 as Datapower Ext
   participant B2 as Convenio
-  participant B1 as Fiserv
+  participant Fiserv
 
   Sofia ->> DP1: Request
   DP1 ->> Bus: RollbackbillAgreementPayment
