@@ -22,7 +22,7 @@ El método ```POST /Rollback``` operación ``RollbackbillAgreementPayment`` debi
 
 HTTPS/REST
 
-## Repositorios servicios atomicos de la funcionalidad
+## Repositorios servicios atomicos de la funcionalidad:
 
 [iib-srv-SrvCreditCardUpdTermFlexcube-middleware-esql](https://github.com/BancoPopular/iib-srv-SrvCreditCardUpdTermFlexcube-middleware-esql)
 
